@@ -1,0 +1,8 @@
+@import "./base.css";
+
+/* Vite template'dagi layout cheklovlarini olib tashlaymiz */
+#app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
